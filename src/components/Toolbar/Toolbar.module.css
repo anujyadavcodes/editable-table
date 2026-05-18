@@ -1,0 +1,142 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border-default);
+  background: var(--bg-surface);
+  flex-shrink: 0;
+  gap: 16px;
+}
+
+.left {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.stats {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stat {
+  font-size: 12px;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.statNum {
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.statLabel {
+  color: var(--text-muted);
+}
+
+.statDirty {
+  color: var(--accent);
+  background: var(--accent-dim);
+  padding: 2px 8px;
+  border-radius: 20px;
+  border: 1px solid rgba(240, 165, 0, 0.2);
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btnClear {
+  height: 32px;
+  padding: 0 12px;
+  border-radius: var(--radius-md);
+  background: var(--red-dim);
+  color: var(--red);
+  font-size: 12px;
+  font-family: var(--font-mono);
+  border: 1px solid rgba(240, 82, 82, 0.2);
+  transition: background var(--transition);
+}
+
+.btnClear:hover {
+  background: rgba(240, 82, 82, 0.18);
+}
+
+.modeToggle {
+  display: flex;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.modeBtn {
+  height: 32px;
+  padding: 0 12px;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  background: transparent;
+  color: var(--text-muted);
+  border: none;
+  transition: background var(--transition), color var(--transition);
+}
+
+.modeBtn:hover {
+  color: var(--text-secondary);
+  background: var(--bg-hover);
+}
+
+.modeBtnActive {
+  background: var(--accent-dim);
+  color: var(--accent);
+}
+
+.modeBtnActive:hover {
+  background: rgba(240, 165, 0, 0.15) !important;
+  color: var(--accent) !important;
+}
+
+.btnExport {
+  height: 32px;
+  padding: 0 14px;
+  border-radius: var(--radius-md);
+  background: var(--accent);
+  color: var(--text-inverse);
+  font-size: 12px;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  border: none;
+  transition: background var(--transition);
+}
+
+.btnExport:hover {
+  background: var(--accent-hover);
+}

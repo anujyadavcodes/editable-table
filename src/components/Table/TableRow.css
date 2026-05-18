@@ -1,0 +1,118 @@
+.table-row {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #efefef;
+  background: #fff;
+  transition: background 0.1s;
+}
+
+.table-row:hover {
+  background: #f9f9f9;
+}
+
+.table-row.editing {
+  background: #fffbeb;
+  border-bottom-color: #fbbf24;
+}
+
+.table-row.dirty {
+  border-left: 3px solid #f59e0b;
+}
+
+.table-cell {
+  padding: 7px 10px;
+  font-size: 13px;
+  color: #222;
+  box-sizing: border-box;
+  overflow: hidden;
+  border-right: 1px solid #f0f0f0;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.table-cell:last-child {
+  border-right: none;
+}
+
+.cell-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+  width: 100%;
+}
+
+.cell-input {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  padding: 3px 6px;
+  font-size: 13px;
+  outline: none;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.cell-input:focus {
+  border-color: #2563eb;
+  background: #fff;
+}
+
+/* row actions */
+.actions-col {
+  width: 160px;
+  min-width: 160px;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.btn {
+  padding: 3px 10px;
+  font-size: 12px;
+  border-radius: 3px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.btn-edit {
+  background: #fff;
+  border-color: #ccc;
+  color: #333;
+}
+
+.btn-edit:hover {
+  border-color: #999;
+  background: #f5f5f5;
+}
+
+.btn-save {
+  background: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+}
+
+.btn-save:hover {
+  background: #1d4ed8;
+}
+
+.btn-cancel {
+  background: #fff;
+  border-color: #ccc;
+  color: #555;
+}
+
+.btn-cancel:hover {
+  background: #f5f5f5;
+}
+
+.btn-undo {
+  background: #fff;
+  border-color: #f59e0b;
+  color: #92400e;
+}
+
+.btn-undo:hover {
+  background: #fffbeb;
+}
